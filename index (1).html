@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="K'NAM MULTISERVICES : services numériques, fiches Google, présence sur Yango, livraison et mise en relation de prestataires à Abidjan.">
+<meta name="theme-color" content="#102b50">
+<title>K'NAM MULTISERVICES | Des solutions à portée de main</title>
+<style>
+:root{--navy:#102b50;--blue:#174b82;--orange:#f59e0b;--ink:#172338;--muted:#64748b;--pale:#f3f7fc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e7edf5}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;color:var(--navy);letter-spacing:.2px}
+.logo{width:43px;height:43px;border-radius:13px;background:var(--orange);display:grid;place-items:center;color:var(--navy);font-size:25px;font-weight:1000}
+.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:700}
+nav{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:700;color:#34445b}
+nav a:hover{color:var(--orange)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:13px 19px;font-weight:800;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--orange);color:var(--navy);box-shadow:0 8px 20px #f59e0b35}.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.03)}
+.btn-outline{border:1px solid #cbd7e5;color:var(--navy);background:#fff}
+.menu{display:none;background:none;border:0;font-size:26px;color:var(--navy)}
+.hero{background:linear-gradient(120deg,#102b50 0%,#174b82 72%,#23649a 100%);color:#fff;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:460px;height:460px;border:1px solid #ffffff20;border-radius:50%;right:-120px;top:-170px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center;padding:82px 0 88px;position:relative;z-index:1}
+.eyebrow{color:#ffc45b;font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:900}
+h1{font-size:clamp(38px,5.5vw,64px);line-height:1.07;letter-spacing:-2px;margin:15px 0 20px}
+.hero p{font-size:18px;color:#e2ebf5;max-width:590px;margin:0 0 28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero .btn-outline{background:#ffffff12;color:#fff;border-color:#ffffff55}
+.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:22px;padding:26px;backdrop-filter:blur(8px);box-shadow:0 25px 70px #06172d55}
+.hero-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.hero-card h3{font-size:20px;margin:0}.pill{background:#f59e0b;color:#102b50;border-radius:30px;padding:5px 10px;font-size:11px;font-weight:900}
+.hero-list{display:grid;gap:13px}.hero-item{display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;background:#ffffff12}
+.hero-item span:first-child{width:36px;height:36px;border-radius:10px;background:#ffffff20;display:grid;place-items:center;font-size:18px}
+.section{padding:76px 0}.section-soft{background:var(--pale)}
+.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head .eyebrow{color:#c47a00}
+h2{font-size:clamp(29px,4vw,42px);line-height:1.15;color:var(--navy);margin:10px 0 12px;letter-spacing:-1px}
+.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:25px;border:1px solid #e5ebf2;border-radius:17px;background:#fff;box-shadow:0 8px 25px #17385b08;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 35px #17385b12}
+.icon{width:48px;height:48px;border-radius:14px;background:#fff3d9;color:#a96300;display:grid;place-items:center;font-size:23px;margin-bottom:17px}
+.card h3{color:var(--navy);margin:0 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0 0 16px}
+.card a{font-size:13px;font-weight:900;color:#b76b00}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-panel{background:linear-gradient(145deg,#102b50,#1c568e);border-radius:22px;padding:32px;color:#fff;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+.about-panel strong{font-size:34px;line-height:1.1}.about-panel p{color:#d9e6f3}
+.checks{display:grid;gap:12px;margin:22px 0}.check{display:flex;gap:10px;align-items:flex-start}.check b{color:#d18a13}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:#fff;border:1px solid #e5ebf2;border-radius:16px;padding:22px}.step-num{font-size:13px;color:#b76b00;font-weight:900;letter-spacing:1px}.step h3{color:var(--navy);margin:8px 0}.step p{font-size:14px;color:var(--muted);margin:0}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}.contact-info{background:var(--navy);border-radius:20px;padding:30px;color:#fff}.contact-info h3{font-size:25px;margin:0 0 10px}.contact-info p{color:#d9e6f3}.contact-line{padding:14px 0;border-top:1px solid #ffffff24}
+form{background:#fff;border:1px solid #e5ebf2;border-radius:20px;padding:28px;box-shadow:0 10px 30px #17385b0a}
+label{display:block;font-size:13px;font-weight:800;color:var(--navy);margin:0 0 6px}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #d6e0eb;border-radius:10px;font:inherit;font-size:14px;margin-bottom:16px;background:#fff;color:var(--ink)}
+textarea{min-height:105px;resize:vertical}input:focus,select:focus,textarea:focus{outline:2px solid #f59e0b66;border-color:var(--orange)}
+footer{background:#091d36;color:#d8e3ef;padding:28px 0}.footer-row{display:flex;justify-content:space-between;gap:18px;align-items:center}.footer-row small{color:#aabbd0}
+.whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:20;background:#20bd66;color:#fff;border-radius:50px;padding:14px 18px;font-weight:900;box-shadow:0 10px 30px #0003}
+.notice{font-size:12px;color:var(--muted);margin-top:10px}
+@media(max-width:800px){nav{display:none;position:absolute;left:0;right:0;top:76px;background:#fff;padding:18px 4%;border-bottom:1px solid #e5ebf2;flex-direction:column;align-items:flex-start;gap:15px}nav.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero-grid,.about,.contact-grid{grid-template-columns:1fr}.hero-grid{padding:62px 0}.hero-card{max-width:560px}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.section{padding:58px 0}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.hero p{font-size:16px}.footer-row{flex-direction:column;align-items:flex-start}.whatsapp-float{right:12px;bottom:12px;padding:12px 15px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#accueil"><span class="logo">K</span><span>K'NAM MULTISERVICES<small>DES SOLUTIONS À PORTÉE DE MAIN</small></span></a>
+  <nav id="nav"><a href="#accueil">Accueil</a><a href="#services">Nos services</a><a href="#apropos">À propos</a><a href="#fonctionnement">Comment ça marche</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-primary" href="https://wa.me/225584596600?text=Bonjour%20K%27NAM%20MULTISERVICES%2C%20je%20souhaite%20des%20informations.">Nous contacter</a>
+  <button class="menu" aria-label="Ouvrir le menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+ </div>
+</header>
+<main>
+<section class="hero" id="accueil"><div class="container hero-grid">
+ <div><div class="eyebrow">Votre partenaire de confiance à Abidjan</div>
+  <h1>Tous vos services.<br><span style="color:#ffbd4a">Un seul contact.</span></h1>
+  <p>K'NAM MULTISERVICES vous accompagne avec des solutions pratiques pour votre activité, votre visibilité et votre quotidien.</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="#services">Découvrir nos services <span>→</span></a><a class="btn btn-outline" href="https://wa.me/225584596600?text=Bonjour%20K%27NAM%20MULTISERVICES">Écrire sur WhatsApp</a></div>
+ </div>
+ <div class="hero-card"><div class="hero-card-top"><h3>Nos domaines d'intervention</h3><span class="pill">MULTISERVICES</span></div>
+  <div class="hero-list">
+   <div class="hero-item"><span>💻</span><b>Services numériques</b></div>
+   <div class="hero-item"><span>📍</span><b>Visibilité Google & Yango</b></div>
+   <div class="hero-item"><span>🤝</span><b>Mise en relation</b></div>
+   <div class="hero-item"><span>🛵</span><b>Livraison & courses</b></div>
+  </div>
+ </div>
+</div></section>
+<section class="section" id="services"><div class="container">
+ <div class="section-head"><div class="eyebrow">Ce que nous faisons</div><h2>Des services adaptés à vos besoins</h2><p>Un accompagnement simple, réactif et orienté vers des solutions concrètes.</p></div>
+ <div class="cards">
+  <article class="card"><div class="icon">💻</div><h3>Services numériques</h3><p>Accompagnement dans vos démarches et besoins numériques, création de contenus et assistance digitale.</p><a href="#contact" onclick="choose('Services numériques')">Demander ce service →</a></article>
+  <article class="card"><div class="icon">📍</div><h3>Création de fiches Google</h3><p>Création ou optimisation de votre présence sur Google afin d'aider vos clients à vous trouver.</p><a href="#contact" onclick="choose('Création de fiches Google')">Demander ce service →</a></article>
+  <article class="card"><div class="icon">🧭</div><h3>Présence sur Yango</h3><p>Accompagnement pour améliorer la visibilité de votre établissement sur les services Yango concernés.</p><a href="#contact" onclick="choose('Présence sur Yango')">Demander ce service →</a></article>
+  <article class="card"><div class="icon">🤝</div><h3>Mise en relation de prestataires</h3><p>Facilitation de contact avec des prestataires pour vos besoins de dépannage et de services.</p><a href="#contact" onclick="choose('Mise en relation de prestataires')">Demander ce service →</a></article>
+  <article class="card"><div class="icon">🛵</div><h3>Livraison</h3><p>Organisation de livraisons et courses selon votre demande, la zone et la disponibilité.</p><a href="#contact" onclick="choose('Livraison')">Demander ce service →</a></article>
+  <article class="card"><div class="icon">✨</div><h3>Autres services</h3><p>Un besoin particulier ? Présentez-nous votre demande et voyons ensemble comment vous aider.</p><a href="#contact" onclick="choose('Autres services')">Parler de mon besoin →</a></article>
+ </div>
+</div></section>
+<section class="section section-soft" id="apropos"><div class="container about">
+ <div><div class="eyebrow">À propos de K'NAM</div><h2>Un interlocuteur pour simplifier vos démarches.</h2><p style="color:var(--muted)">K'NAM MULTISERVICES rassemble plusieurs prestations au même endroit. Notre priorité : comprendre votre besoin, vous orienter vers le bon service et faciliter la prise de contact.</p>
+ <div class="checks"><div class="check"><b>✓</b><span>Un contact direct et accessible</span></div><div class="check"><b>✓</b><span>Des prestations présentées clairement</span></div><div class="check"><b>✓</b><span>Une prise de demande simple par WhatsApp</span></div></div>
+ <a class="btn btn-primary" href="#contact">Parler à notre équipe</a></div>
+ <div class="about-panel"><div class="eyebrow">Notre engagement</div><strong>Rapidité.<br>Simplicité.<br>Fiabilité.</strong><p>Nous vous aidons à trouver une solution adaptée à votre besoin.</p><div style="font-size:12px;color:#ffcf78;font-weight:800;letter-spacing:1.5px">K'NAM MULTISERVICES · ABIDJAN</div></div>
+</div></section>
+<section class="section" id="fonctionnement"><div class="container">
+ <div class="section-head"><div class="eyebrow">Simple et pratique</div><h2>Comment bénéficier de nos services ?</h2><p>Trois étapes pour nous faire parvenir votre demande.</p></div>
+ <div class="steps"><div class="step"><div class="step-num">ÉTAPE 01</div><h3>Choisissez un service</h3><p>Parcourez nos prestations et identifiez celle qui correspond à votre besoin.</p></div><div class="step"><div class="step-num">ÉTAPE 02</div><h3>Expliquez votre besoin</h3><p>Remplissez le formulaire ou écrivez-nous directement sur WhatsApp.</p></div><div class="step"><div class="step-num">ÉTAPE 03</div><h3>Recevez une réponse</h3><p>Nous échangeons avec vous pour préciser la demande et les prochaines étapes.</p></div></div>
+</div></section>
+<section class="section section-soft" id="contact"><div class="container">
+ <div class="section-head"><div class="eyebrow">Contact</div><h2>Parlons de votre projet</h2><p>Décrivez votre besoin. Votre demande sera préparée dans WhatsApp pour être envoyée à notre équipe.</p></div>
+ <div class="contact-grid">
+  <div class="contact-info"><h3>Restons en contact</h3><p>Pour toute information ou demande de prestation, contactez K'NAM MULTISERVICES.</p>
+   <div class="contact-line"><small>WHATSAPP / TÉLÉPHONE</small><br><strong>+225 05 84 59 66 00</strong></div>
+   <div class="contact-line"><small>ZONE D'INTERVENTION</small><br><strong>Abidjan et environs</strong></div>
+   <div class="contact-line"><small>RÉPONSE</small><br><strong>Contactez-nous pour connaître nos disponibilités.</strong></div>
+  </div>
+  <form id="contactForm">
+   <label for="name">Votre nom</label><input id="name" name="name" placeholder="Ex. : Jean" required>
+   <label for="service">Service souhaité</label><select id="service" name="service" required><option value="">Sélectionner un service</option><option>Services numériques</option><option>Création de fiches Google</option><option>Présence sur Yango</option><option>Mise en relation de prestataires</option><option>Livraison</option><option>Autres services</option></select>
+   <label for="message">Votre message</label><textarea id="message" name="message" placeholder="Expliquez brièvement votre besoin..." required></textarea>
+   <button class="btn btn-primary" type="submit" style="width:100%">Envoyer ma demande sur WhatsApp →</button>
+   <div class="notice">En cliquant, WhatsApp s'ouvrira avec votre message prêt à être envoyé. Aucun paiement n'est effectué sur ce site.</div>
+  </form>
+ </div>
+</div></section>
+</main>
+<footer><div class="container footer-row"><div class="brand" style="color:#fff"><span class="logo">K</span><span>K'NAM MULTISERVICES<small style="color:#aabbd0">DES SOLUTIONS À PORTÉE DE MAIN</small></span></div><small>© <span id="year"></span> K'NAM MULTISERVICES. Tous droits réservés.</small></div></footer>
+<a class="whatsapp-float" href="https://wa.me/225584596600?text=Bonjour%20K%27NAM%20MULTISERVICES">☏ WhatsApp</a>
+<script>
+const wa='225584596600';
+function choose(service){const s=document.getElementById('service');if(s)s.value=service;}
+document.getElementById('contactForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim();
+ const service=document.getElementById('service').value;
+ const message=document.getElementById('message').value.trim();
+ const body=`Bonjour K'NAM MULTISERVICES,\n\nJe m'appelle ${name}.\nService souhaité : ${service}.\nMa demande : ${message}\n\nMerci de me recontacter.`;
+ window.open(`https://wa.me/${wa}?text=${encodeURIComponent(body)}`,'_blank','noopener');
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body></html>
